@@ -311,6 +311,13 @@ article.post-card h2{font-size:1.15rem;margin:.3rem 0 .6rem}
 @keyframes cj-pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
 @keyframes cj-linha{0%,100%{stroke-opacity:.15}50%{stroke-opacity:.6}}
 @keyframes cj-brilho{0%,100%{filter:none}50%{filter:drop-shadow(0 0 6px rgba(0,212,255,.7))}}
+/* 25/12/2026: roupa e enfeite da data (tema.js põe data-tema no <html>) */
+html[data-tema=natal] .cj-t-natal,html[data-tema=anonovo] .cj-t-anonovo,html[data-tema=halloween] .cj-t-halloween,html[data-tema=amor] .cj-t-amor{display:inline}
+html[data-tema] body::before{content:"";position:fixed;inset:0 0 auto;height:4px;z-index:1000;pointer-events:none}
+html[data-tema=natal] body::before{background:repeating-linear-gradient(90deg,#D8323C 0 28px,#fff 28px 40px,#2F7D4F 40px 68px,#fff 68px 80px)}
+html[data-tema=anonovo] body::before{background:linear-gradient(90deg,#FFD35C,#00D4FF,#FF5A9E,#FFD35C)}
+html[data-tema=halloween] body::before{background:linear-gradient(90deg,#6B2A12,#E8731A,#6B2A12)}
+html[data-tema=amor] body::before{background:linear-gradient(90deg,#A83262,#FF5A8A,#A83262)}
 .mascote-hero{max-width:220px;margin:0 auto 1rem}
 .hero-arte .coruja{width:min(320px,80%);height:auto}
 .mascote-lado{display:flex;align-items:center;gap:1.5rem;justify-content:center;flex-wrap:wrap}
