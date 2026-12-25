@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.678
+Comment savoir si vous avez le vrai MONAD ? Comparez un code.
+
+00:00:03.678 --> 00:00:09.878
+Notre site, monadlabs point org, affiche un code à côté de chaque fichier.
+
+00:00:09.878 --> 00:00:15.878
+Sous Linux, cette commande affiche le code du fichier téléchargé.
+
+00:00:15.878 --> 00:00:20.878
+Même code ? C’est bien le fichier que nous avons publié.
+
+00:00:20.878 --> 00:00:26.878
+Nous avons modifié un détail d’une copie. Code différent : supprimez le fichier.
+
+00:00:26.878 --> 00:00:30.278
+Essayez gratuitement, sur Android, Windows ou Linux.
